@@ -14,7 +14,6 @@ A first look at Bloom while we finish the full release. Grab one, play some game
 Previews are ready now for:
 
 * FunnyPlaying: Retro Pixel Pocket
-* GKD: Pixel 2
 * MagicX: Zero 28
 * MiniLoong: Pocket 1
 * TrimUI: Brick / Hammer, Brick Pro
